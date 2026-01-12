@@ -41,6 +41,6 @@ func main() {
 		}),
 	}
 
-	fmt.Println("GopherLoad balanceando en http://localhost:8080")
+	fmt.Println("GopherLoad balanceando")
 	server.ListenAndServe()
 }
